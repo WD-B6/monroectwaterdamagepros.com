@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monroectwaterdamagepros.com/sitemap.xml

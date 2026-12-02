@@ -1,0 +1,1 @@
+(function(){var b=document.querySelector(".nav-toggle"),m=document.getElementById("mobilemenu");if(!b||!m)return;b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");});})();
